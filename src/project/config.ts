@@ -5,7 +5,7 @@ export const config: Config = {
     siteURLOrigin: "https://granqvist.sls.fi",
     projectNameDB: "granqvist",
     projectId: 2,
-    backendBaseURL: "https://api.sls.fi/digitaledition",
+    backendBaseURL: "https://granqvist-api.sls.fi/digitaledition",
     alternateFacsimileBaseURL: "",
     i18n: {
       languages: [
