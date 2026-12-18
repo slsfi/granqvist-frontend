@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.0-production.1] – 2026-12-18
+
 ### Changed
 
-- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
+- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository. ([3910fb3](https://github.com/slsfi/granqvist-frontend/commit/3910fb3df0b5fd6b2a593562dafee84700f76f1f))
+- Nginx: set real IP from trusted upstream proxy. ([a98b2d8](https://github.com/slsfi/granqvist-frontend/commit/a98b2d8d4f69be32938ed37aee19b84985dd3e1e))
 
 
 
@@ -2192,6 +2196,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.0-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.2.3-production.1...4.3.0-production.1
 [4.2.3-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.1.0-production.1...4.2.1-production.1
 [4.1.0-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.0.0-production.1...4.1.0-production.1
