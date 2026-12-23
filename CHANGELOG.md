@@ -8,11 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-23
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Disable static collection menu generation.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([417a7d6](https://github.com/slsfi/granqvist-frontend/commit/417a7d608af9db72d18713b47cfcf0ba4859b214))
+- Disable static collection menu generation. ([4e4caa4](https://github.com/slsfi/granqvist-frontend/commit/4e4caa466a6068f2af0ee429941acf48eb03160b))
+- Lower SSR rate limit limit to 60 requests per minute. ([da81be9](https://github.com/slsfi/granqvist-frontend/commit/da81be9127d80fbae7f1e1a51eacd1c89dfa1e76))
 
 
 
@@ -2216,6 +2220,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.3.0-production.1...4.3.1-production.1
 [4.3.0-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.2.3-production.1...4.3.0-production.1
 [4.2.3-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.1.0-production.1...4.2.1-production.1
