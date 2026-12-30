@@ -82,15 +82,15 @@ export const config: Config = {
       collectionId: 147,
       title: "Birth and Childhood Among the Arabs",
       filename: "granqvist-birth-and-childhood-among-the-arabs.pdf",
-      externalFileURL: "https://api.sls.fi/digitaledition/granqvist/files/147/pdf/granqvist-birth-and-childhood-among-the-arabs.pdf/true",
+      externalFileURL: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/147/pdf/granqvist-birth-and-childhood-among-the-arabs.pdf/true",
       coverURL: "assets/images/covers/books/granqvist_birth_and_childhood_among_the_arabs.jpg",
       downloadOptions: [
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/147/pdf/granqvist-birth-and-childhood-among-the-arabs.pdf/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/147/pdf/granqvist-birth-and-childhood-among-the-arabs.pdf/true",
           label: "PDF"
         },
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/147/epub/granqvist-birth-and-childhood-among-the-arabs.epub/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/147/epub/granqvist-birth-and-childhood-among-the-arabs.epub/true",
           label: "EPUB"
         }
       ]
@@ -99,15 +99,15 @@ export const config: Config = {
       collectionId: 148,
       title: "Child Problems Among the Arabs",
       filename: "granqvist-child-problems-among-the-arabs.pdf",
-      externalFileURL: "https://api.sls.fi/digitaledition/granqvist/files/148/pdf/granqvist-child-problems-among-the-arabs.pdf/true",
+      externalFileURL: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/148/pdf/granqvist-child-problems-among-the-arabs.pdf/true",
       coverURL: "assets/images/covers/books/granqvist_child_problems_among_the_arabs.jpg",
       downloadOptions: [
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/148/pdf/granqvist-child-problems-among-the-arabs.pdf/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/148/pdf/granqvist-child-problems-among-the-arabs.pdf/true",
           label: "PDF"
         },
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/148/epub/granqvist-child-problems-among-the-arabs.epub/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/148/epub/granqvist-child-problems-among-the-arabs.epub/true",
           label: "EPUB"
         }
       ]
@@ -116,15 +116,15 @@ export const config: Config = {
       collectionId: 30,
       title: "Marriage Conditions in a Palestinian Village I",
       filename: "granqvist-marriage-conditions-in-a-palestinian-village-1.pdf",
-      externalFileURL: "https://api.sls.fi/digitaledition/granqvist/files/30/pdf/granqvist-marriage-conditions-in-a-palestinian-village-1.pdf/true",
+      externalFileURL: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/30/pdf/granqvist-marriage-conditions-in-a-palestinian-village-1.pdf/true",
       coverURL: "assets/images/covers/books/granqvist_marriage_conditions_in_a_palestinian_village_1.jpg",
       downloadOptions: [
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/30/pdf/granqvist-marriage-conditions-in-a-palestinian-village-1.pdf/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/30/pdf/granqvist-marriage-conditions-in-a-palestinian-village-1.pdf/true",
           label: "PDF"
         },
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/30/epub/granqvist-marriage-conditions-in-a-palestinian-village-1.epub/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/30/epub/granqvist-marriage-conditions-in-a-palestinian-village-1.epub/true",
           label: "EPUB"
         }
       ]
@@ -133,15 +133,15 @@ export const config: Config = {
       collectionId: 31,
       title: "Marriage Conditions in a Palestinian Village II",
       filename: "granqvist-marriage-conditions-in-a-palestinian-village-2.pdf",
-      externalFileURL: "https://api.sls.fi/digitaledition/granqvist/files/31/pdf/granqvist-marriage-conditions-in-a-palestinian-village-2.pdf/true",
+      externalFileURL: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/31/pdf/granqvist-marriage-conditions-in-a-palestinian-village-2.pdf/true",
       coverURL: "assets/images/covers/books/granqvist_marriage_conditions_in_a_palestinian_village_2.jpg",
       downloadOptions: [
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/31/pdf/granqvist-marriage-conditions-in-a-palestinian-village-2.pdf/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/31/pdf/granqvist-marriage-conditions-in-a-palestinian-village-2.pdf/true",
           label: "PDF"
         },
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/31/epub/granqvist-marriage-conditions-in-a-palestinian-village-2.epub/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/31/epub/granqvist-marriage-conditions-in-a-palestinian-village-2.epub/true",
           label: "EPUB"
         }
       ]
@@ -150,15 +150,15 @@ export const config: Config = {
       collectionId: 149,
       title: "Muslim Death and Burial",
       filename: "granqvist-muslim-death-and-burial.pdf",
-      externalFileURL: "https://api.sls.fi/digitaledition/granqvist/files/149/pdf/granqvist-muslim-death-and-burial.pdf/true",
+      externalFileURL: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/149/pdf/granqvist-muslim-death-and-burial.pdf/true",
       coverURL: "assets/images/covers/books/granqvist_muslim_death_and_burial.jpg",
       downloadOptions: [
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/149/pdf/granqvist-muslim-death-and-burial.pdf/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/149/pdf/granqvist-muslim-death-and-burial.pdf/true",
           label: "PDF"
         },
         {
-          url: "https://api.sls.fi/digitaledition/granqvist/files/149/epub/granqvist-muslim-death-and-burial.epub/true",
+          url: "https://granqvist-api.sls.fi/digitaledition/granqvist/files/149/epub/granqvist-muslim-death-and-burial.epub/true",
           label: "EPUB"
         }
       ]
