@@ -8,9 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.2] – 2026-12-30
+
 ### Fixed
 
-- Config: pdf and epub backend URLs.
+- Config: pdf and epub backend URLs. ([0275f17](https://github.com/slsfi/granqvist-frontend/commit/0275f178c7f70862acfefdd28e1a4c47ffe87fbf))
 
 
 
@@ -2224,6 +2228,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.2]: https://github.com/slsfi/granqvist-frontend/compare/4.3.1-production.1...4.3.1-production.2
 [4.3.1-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.3.0-production.1...4.3.1-production.1
 [4.3.0-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.2.3-production.1...4.3.0-production.1
 [4.2.3-production.1]: https://github.com/slsfi/granqvist-frontend/compare/4.2.1-production.1...4.2.3-production.1
